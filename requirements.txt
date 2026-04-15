@@ -1,0 +1,7 @@
+streamlit
+firebase-admin
+pyrebase4
+pandas
+plotly
+scikit-learn
+openai
